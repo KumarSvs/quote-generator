@@ -1,0 +1,12 @@
+<div class="quote-container">
+  <h1>Random Quote Generator</h1>
+  
+  <div class="quote-box">
+    <p class="quote-text" *ngIf="!loading">"{{ quote }}"</p>
+    <p class="loading" *ngIf="loading">Loading...</p>
+  </div>
+  
+  <button (click)="this.ngOnInit()" [disabled]="loading">
+    {{ loading ? 'Loading...' : 'Get New Quote' }}
+  </button>
+</div>
